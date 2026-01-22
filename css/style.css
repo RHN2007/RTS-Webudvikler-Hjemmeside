@@ -1,0 +1,89 @@
+body { /* selve kroppen af hele siden, brugt til at skifte fonten i dette tilfælde. */
+    font-family: Arial, Helvetica, sans;
+    margin: auto;  /* sikre at der ikke er noget "luft" ved siden af headeren. --!> */
+}
+
+header { /* Toppen af siden, i dette tilfælde brugt til at give topenn en anden baggrund så vi kan smide et logo og tabs/links på. */
+    background-color: lightgray;
+    max-height: 6em;
+    height: auto;
+    width: 100%;
+    position: fixed; /* definer at headeren skal være "låst" så den ikke bevæger sig når man scroller langs hjemmesiden. */
+    top: 0; /* sikre at headeren er øverst på siden. */
+}
+
+header img { /* Logoet på toppen af headeren. */
+    scale: 0.45;
+    position: relative; /* lader os rykke på logoet ved hjælp af top, left, right, bottom etc. */
+    top: -4em;
+}
+
+
+nav li { /* De små lodrete stejer ved siden af links/tabs i headeren. */
+    border-right: 1px solid black; /* lav en ensidigt border som er 1 pixel, bruges til at seperere hvert "tab" i headeren. */
+    padding-right: 20px; /* Laver et "mellemrum" til højre på 20 pixels som får de | strejer som vi skal bruge til at seperere vores tabs. */
+}
+
+nav li:last-child { /* fjern den sidste strej da vi ikke har brug for den. */
+    border-right: none; 
+}
+
+nav ul { /* Vores "Unordered list" i toppen af siden som vi bruger som links til andre sider. */ 
+    list-style: none; /* Fjerne prikken ved siden af hvert list element/link */
+    display: flex; /* Få vores list elementer/links til at stå vandret istedet for lodret. */
+    justify-content: flex-start; /* Få elemnterne/links til at stå ved "starten" aka venstre */
+    gap: 1.5em; /* lav et "gap/mellemrum" imellem hvert link. */
+    position: relative;
+    top: -12em;
+    right: -3em;
+}
+
+nav a { /* ænderinger af vores links, i dette tilfælde er det farve og fjerne linjen under vores links. */
+    text-decoration: none; /* fjern underlinen under links. */
+    color: rgb(90, 90, 255);
+}
+
+
+main h1 { /* Ændering af alle vores h1 (store text) elementer, i dette tilfælde er det position på siden. */
+    display: flex;
+    justify-content: center;
+    margin-top: 4em; /* rykker vores h1 elementer 100 pixels ned da ellers ville de blive dækket af headeren. */
+}
+
+main p { /* Ændering af alle vores p (paragraf/småt tekst) elementer, i dette tilfælde er det position på siden. */
+    text-align: center;
+}
+
+
+.hjem-liste { /* Ændring af vores liste på index.html/hjem side, her centrere vi listen og får vores prikker i siden til at line op. */
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
+
+.picture-size{ /* Ændre vores billeders størrelse og position (centreret) i vores "memes" html fil. */
+    max-width: 500px;
+    width: 100%;
+    display: block; /* få det første billede til at blive vist øverest og så det næste nedenunder om og om igen. */ 
+    margin: 0 auto; /* centrere lortet... */
+    height: auto;
+    padding: 20px;
+    box-sizing: border-box; /* vil ærligt talt gerne skrive hvad f#@k den her gør men er ikke helt sikker og jeg er for træt til at finde ud af det, fremtidig mig problem... */
+}
+
+.grid { /* Vis vores navne på eleverne i klassen i en 3 x z (z er uendtlig) ned af siden */
+    display: grid; /* Gør at vores indhold (elever i klassen i dette tilfælde) bliver vist i rækker og kolonner. */
+    grid-template-columns: 1fr 1fr 1fr; /* deler gridden op i 3 per linje eller som sagt før 3 x z */ 
+    gap: 20px;
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto; 
+}
+
+.name-box { /* vores elever i klassens box som er rundt om deres navn. */
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black; /* laver en sort outline rundt om vores box. */
+    border-radius: 50px; /* gør vores box have runde kanter. */
+    padding: 10px 10px; /* definer hvor stor boxen er, (10 pixel høj, 10 pixel bred.) */
+    text-align: center;
+}
